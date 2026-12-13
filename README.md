@@ -1,5 +1,7 @@
 # Cupertino（果味原生）
 
+**[在线体验此主题](https://2fa-themes.pages.dev/#cupertino-for-2fa)**
+
 侧栏按服务查找，分组列表突出当前码和圆环倒计时。手机用下拉选择服务，下一码放在账号菜单中。
 
 ![浅色桌面预览](preview.webp)
