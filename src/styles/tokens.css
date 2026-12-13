@@ -1,0 +1,101 @@
+/* Cupertino palette, geometry and spacing tokens.
+   Mirrors src/hostAppearance.js so the host's dialogs match seamlessly
+   (verified by tests/theme.test.js). */
+.cup-theme {
+  color-scheme: light;
+  --cup-surface: #ffffff;
+  --cup-subtle: #f5f5f7;
+  --cup-hover: #ebebf0;
+  --cup-text: #1d1d1f;
+  --cup-muted: #6e6e73;
+  --cup-line: #e5e5ea;
+  --cup-stroke: #c7c7cc;
+  --cup-accent: #0066cc;
+  --cup-accent-hover: #0055b3;
+  --cup-accent-text: #ffffff;
+  --cup-selected: #e5f0ff;
+  --cup-danger: #c42f26;
+  --cup-danger-background: #ffeceb;
+  --cup-danger-fill: #c42f26;
+  --cup-danger-fill-hover: #a82820;
+  --cup-danger-text: #ffffff;
+  --cup-warning: #8a5a00;
+  --cup-warning-background: #fff4d6;
+  --cup-success: #18794e;
+  --cup-success-background: #e4f7ed;
+  --cup-header-bg: rgba(255, 255, 255, 0.78);
+  --cup-radius: 16px;
+  --cup-control-radius: 10px;
+  --cup-shadow: 0 4px 20px #00000012;
+  --cup-card-shadow: 0 1px 3px #0000000a, 0 8px 24px #0000000a;
+  --cup-font:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --cup-code-font:
+    ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  --cup-gap: 18px;
+  --cup-card-padding: 18px;
+  --cup-code-size: 2.05rem;
+  --cup-touch: 44px;
+}
+
+[data-theme="dark"] .cup-theme {
+  color-scheme: dark;
+  --cup-surface: #1c1c1e;
+  --cup-subtle: #000000;
+  --cup-hover: #2c2c2e;
+  --cup-text: #f5f5f7;
+  --cup-muted: #98989d;
+  --cup-line: #38383a;
+  --cup-stroke: #48484a;
+  --cup-accent: #5ac8fa;
+  --cup-accent-hover: #7dd6ff;
+  --cup-accent-text: #001f33;
+  --cup-selected: #132c44;
+  --cup-danger: #ff6961;
+  --cup-danger-background: #3b1817;
+  --cup-danger-fill: #ff6961;
+  --cup-danger-fill-hover: #ff8a84;
+  --cup-danger-text: #2c0605;
+  --cup-warning: #ffd60a;
+  --cup-warning-background: #382f08;
+  --cup-success: #30d158;
+  --cup-success-background: #10331b;
+  --cup-header-bg: rgba(28, 28, 30, 0.78);
+  --cup-shadow: 0 8px 28px #00000066;
+  --cup-card-shadow: 0 2px 12px #0000004d;
+}
+
+.cup-theme[data-accent="indigo"] {
+  --cup-accent: #4f46e5;
+  --cup-accent-hover: #4338ca;
+  --cup-accent-text: #ffffff;
+  --cup-selected: #eef2ff;
+}
+
+[data-theme="dark"] .cup-theme[data-accent="indigo"] {
+  --cup-accent: #9da3ff;
+  --cup-accent-hover: #b8bdff;
+  --cup-accent-text: #14163a;
+  --cup-selected: #23264d;
+}
+
+.cup-theme[data-accent="teal"] {
+  --cup-accent: #0e7490;
+  --cup-accent-hover: #0c6078;
+  --cup-accent-text: #ffffff;
+  --cup-selected: #e0f7fa;
+}
+
+[data-theme="dark"] .cup-theme[data-accent="teal"] {
+  --cup-accent: #5eead4;
+  --cup-accent-hover: #88f2e1;
+  --cup-accent-text: #072a26;
+  --cup-selected: #133835;
+}
+
+.cup-theme[data-density="compact"] {
+  --cup-gap: 12px;
+  --cup-card-padding: 14px;
+  --cup-code-size: 1.65rem;
+}
